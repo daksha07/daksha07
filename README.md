@@ -4,7 +4,7 @@
 
 ### Building Intelligent Solutions with AI & Technology
 
-[![Email](https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dakshashetty9@gmail.com)
+[![Contact Me](https://img.shields.io/badge/CONTACT_ME-Gmail-red?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=dakshashetty9@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-daksha07-black?style=for-the-badge&logo=github)](https://github.com/daksha07)
 
 </div>
