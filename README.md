@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00E5A8&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Daksha+Shetty;AI+Enthusiast;Python+Developer;Technical+Trainer;Always+Learning.+Always+Building." />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00E5A8&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Daksha+Shetty;AI+Enthusiast;Python+Developer;Computer+Vision+Enthusiast;Always+Learning.+Always+Building." />
 
 ### Building Intelligent Solutions with AI & Technology
 
@@ -13,14 +13,13 @@
 
 ## 👩‍💻 About Me
 
-Hello! I'm **Daksha Shetty**, a technology enthusiast interested in Artificial Intelligence and software development.
+Hello! I'm **Daksha Shetty**, a technology enthusiast passionate about Artificial Intelligence and software development.
 
 - 🎓 Graduate from Srinivas University.
-- 💼 Currently working at Taniya Technology.
-- 🤖 Passionate about Artificial Intelligence and Computer Vision.
-- 👩‍🏫 Interested in teaching and sharing technical knowledge.
-- 🚀 Enjoy developing practical AI-based applications.
-- 🌱 Always exploring new technologies and improving my skills.
+- 🤖 Interested in Artificial Intelligence and Computer Vision.
+- 💻 Exploring Python and software development.
+- 🚀 Enjoy building practical AI-based applications.
+- 🌱 Always learning and exploring new technologies.
 
 ---
 
@@ -62,7 +61,7 @@ An AI-powered vision assistance prototype designed to help visually impaired peo
 
 <div align="center">
 
-[![VisionAI Repository](https://img.shields.io/badge/Explore-VisionAI-00BFA6?style=for-the-badge&logo=github)](https://github.com/daksha07/VisionAI)
+[![Explore VisionAI](https://img.shields.io/badge/Explore-VisionAI-00BFA6?style=for-the-badge&logo=github)](https://github.com/daksha07/VisionAI)
 
 </div>
 
@@ -75,7 +74,7 @@ An AI-powered vision assistance prototype designed to help visually impaired peo
 - Computer Vision
 - Python Development
 - Full Stack Development
-- Technical Training
+- Technology and Innovation
 
 ---
 
