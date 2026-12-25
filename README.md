@@ -40,6 +40,22 @@ Hello! I'm **Daksha Shetty**, a technology enthusiast passionate about Artificia
 `Python` `Tkinter` `SQLite` `Git` `GitHub`
 
 ---
+## 🔧 Currently Working On
+
+### 🤖 Kinematic Robotic Arm
+
+Exploring a robotic arm system focused on **kinematics, motion control, and coordinate-based positioning**.
+
+The project involves understanding how joint movements translate into end-effector positioning while exploring the integration of **Python, robotics, ROS, and computer vision**.
+
+| **Focus Area** | **Description** |
+|---|---|
+| Kinematics | Forward and inverse kinematic calculations |
+| Motion Control | Controlled joint and arm movement |
+| Positioning | Coordinate-based movement |
+| Software | Python-based control and calculations |
+| Robotics | Exploring ROS integration |
+| Vision | Future computer vision integration |
 
 ## 🚀 Featured Project
 
